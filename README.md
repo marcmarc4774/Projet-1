@@ -1,1 +1,1 @@
-Répertoire du prjet 1 en web 2
+Répertoire du projet 1 en web 2
